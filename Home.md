@@ -5,7 +5,7 @@
 <li>Alonso Montero Fuentes
 <li>Brian Morera Madriz
 <li>Isaac Eduardo Gómez Sánchez
-</ul>* 
+</ul>
 <h2>Introducción</h2>
 Un proyecto con el fin de crear sistema de domótica de bajo costo y DIY(hágalo usted mismo), utilizando herramientas de software libre.
 

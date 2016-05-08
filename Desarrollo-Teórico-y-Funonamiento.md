@@ -35,4 +35,12 @@ Indica los símbolos de los componentes bus utilizados y la conexión física (c
 Muestra la conexión funcional entre cada componente y los efectos que produce sobre los demás.<p>
 <H2>Bloques de Parámetros</H2>
 <p>
-Representan un resumen de componentes + aplicaciones + objetos de comunicación + parámetros.
+Representan un resumen de componentes + aplicaciones + objetos de comunicación + parámetros.<p>
+<H1>Funcionamiento</H1>
+<p>El sistema se puede comportar de dos maneras: forma automáticamente o forma manual.<p>
+<p>
+Cuando es de forma manual, el sistema acepta la condición dada sin imporatar las condiciones del ambiente existentes, por ende las medidas de los sensores. Esto es, apagar o encender un actuador un tiempo indefinido hasta que el usuario lo halla especificado o cambie el estado.<p>
+<p>
+De manera automática, es importante conocer qué tan sensible se le dá los valores al sistema para que el actuador realice su acción.<p>
+<p>
+Para la iluminación, esta se encenderá si y sólo si, es de noche y se detecta movimiento dentro de la habitación. Con respecto a la ventilación, cuando la temperatura es mayor a la deseada y se apagará cuando la temperatura descienda. Con respecto a la cámara, esta toma una fotografía cuando el usuario así lo requiera.<p>

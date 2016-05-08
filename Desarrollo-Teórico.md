@@ -29,4 +29,10 @@ Una forma es por medio de <b>cableado</b>, por medio de: línea eléctrica, par 
 Un protocolo es un conjunto de reglas normalizadas para la representación, señalización, autentificación y detección de errores necesario para enviar información a través de un canal de comunicación.<p>
 <H2>Diagrama Lógico</H2>
 <p>
-Indica los símbolos de los componentes
+Indica los símbolos de los componentes bus utilizados y la conexión física (cableado) a la línea.<p>
+<H2>Diagama Funcional</H2>
+<p>
+Muestra la conexión funcional entre cada componente y los efectos que produce sobre los demás.<p>
+<H2>Bloques de Parámetros</H2>
+<p>
+Representan un resumen de componentes + aplicaciones + objetos de comunicación + parámetros.

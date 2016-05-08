@@ -7,5 +7,5 @@
 <li>Isaac Eduardo Gómez Sánchez
 </ul>
 <h2>Introducción</h2>
-Un proyecto con el fin de crear sistema de domótica de bajo costo y DIY(hágalo usted mismo), utilizando herramientas de software libre.
+Un proyecto con el fin de desarrollar un sistema de domótica de bajo costo y a la vez bajo la modalidad DIY(hágalo usted mismo), utilizando herramientas de software libre.
 

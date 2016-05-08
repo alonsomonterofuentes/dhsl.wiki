@@ -23,7 +23,7 @@ Otras topologías conocidas son estrella, anillo, bus, malla, árbol.<p>
 <p>
 Se refiere en la manera en que los componenetes están conectados entre sí.<p>
 <p>
-Una forma es por medio de <b>cableado<b>, por medio de: línea eléctrica, par trenzado, UTP. Además Inalámbrico, Óptico, Mixto.<p>
+Una forma es por medio de <b>cableado</b>, por medio de: línea eléctrica, par trenzado, UTP. Además Inalámbrico, Óptico, Mixto.<p>
 <H2>Protocolo</H2>
 <p>
 Un protocolo es un conjunto de reglas normalizadas para la representación, señalización, autentificación y detección de errores necesario para enviar información a través de un canal de comunicación.<p>

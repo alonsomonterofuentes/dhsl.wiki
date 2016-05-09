@@ -7,9 +7,13 @@
 <li>2 x Arduino Uno
 </ul>
 <H2>Preparación del Raspberry Pi</H2>
+<img src="https://github.com/alonsomonterofuentes/dhsl/blob/master/ventilador.png" style="width:304px;height:228px;">
+<img src="https://github.com/alonsomonterofuentes/dhsl/blob/master/iluminacion.png" style="width:304px;height:228px;">
 <p>
 Para el proyecto se utilizó la distribución <a href="https://www.raspbian.org">Raspbian</a> como el sistema operativo que corre en el Raspberry Pi. Para instalar este sistema operativo, siga las <a href="https://www.raspberrypi.org/documentation/installation/installing-images/">instrucciones</a> oficiales de instalación.
 </p>
+<H2>Preparación de los arduinos</H2>
+Los arduinos deben estar conectados a los sensores y actuadores de la siguiente manera:
 
 <H2>Obtención del código</H2>
 <p>Vaya al directorio donde quiere instalar el programa</p>

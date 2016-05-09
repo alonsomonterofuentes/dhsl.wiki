@@ -4,7 +4,7 @@
 <li>Python 2.7
 <li>Arduino IDE
 <li>Raspberry Pi
-2 x Arduino Uno
+<li>2 x Arduino Uno
 </ul>
 <H2>Preparación del Raspberry Pi</H2>
 <p>

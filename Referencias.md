@@ -1,9 +1,9 @@
 <H1>Fuentes Bibliográfias</H2>
 <ul>
-<li>Arduino.c.c. (2016). Arduino-Introduction. Recuperado el 5 de abril del 2016 desde: https://www.arduino.cc/en/Guide/Introduction
-<li>Chris Liechti. Python. pyserial (versión 3.0.1). [software]. Disponible en: https://pypi.python.org/pypi/pyserial
-<li>Colegio de Ingenieros Especialistas de Córdoba. (2011). Guía de contenidos mínimos para la elaboración de un proyecto de domótica. Recuperado de: http://web.archive.org/web/20120710203547/http://ingenieria.org.ar/archivos/Domotica-CIEC.pdf
-<li>OpenSSH. Openssh Features. Recuperado el 4 de abril del 2016 desde : http://www.openssh.com/features.html
-<li>Raspbian. Frontpage-Raspbian. Recuperado el 4 de abril del 2016 desde: https://www.raspbian.org/
-<li>Wiring. Frontpage-Wiring. Recuperado el 3 de abril del 2016 desde: \url{http://wiring.org.co/}
+<li>Arduino.c.c. (2016). <b>Arduino-Introduction</b>. Recuperado el 5 de abril del 2016 desde: <code>https://www.arduino.cc/en/Guide/Introduction</code>
+<li>Chris Liechti. <b>Python</b>. pyserial (versión 3.0.1). [software]. Disponible en: <code>https://pypi.python.org/pypi/pyserial</code>
+<li>Colegio de Ingenieros Especialistas de Córdoba. (2011). <b>Guía de contenidos mínimos para la elaboración de un proyecto de domótica</b>. Recuperado de: <code>http://web.archive.org/web/20120710203547/http://ingenieria.org.ar/archivos/Domotica-CIEC.pdf</code>
+<li>OpenSSH. <b>Openssh Features</b>. Recuperado el 4 de abril del 2016 desde : <code>http://www.openssh.com/features.html</code>
+<li>Raspbian. <b>Frontpage-Raspbian</b>. Recuperado el 4 de abril del 2016 desde: <code>https://www.raspbian.org/</code>
+<li>Wiring.<b>Frontpage-Wiring</b>. Recuperado el 3 de abril del 2016 desde: <code>http://wiring.org.co/</code>
 </ul>

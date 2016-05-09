@@ -36,7 +36,7 @@ Ahora de ahí,abra el archivo <code>iluminacion.ino</code>
 <p>*Asegurarse de que no se este subiendo al mismo puerto, esto puede ser verificado como en esta imagen:</p>
 <img src="https://www.arduino.cc/en/uploads/Guide/Edison_linux_port_select.png" style="width:304px;height:228px;">
 <p>Cuando los arduinos esten conectados, se debe conectar una cámara web al Raspberry Pi</p>
-<H2>Instrucciones de uso</H2>
+<H1>Instrucciones de uso</H1>
 <p>
 Una vez que ambos arduinos estén conectados, y con su programa subido, vaya el directorio donde clonó el repositorio y corra el comando </p>
 <code>pi@raspberrypi:~/dhsl$ python menu.py</code>
@@ -68,3 +68,12 @@ Si se selecciona control automático, es importante darle un valor a la distanci
 </ul>
 </p>Al terminar de configurar las opciones se debe seleccionar la opción <code>Escribir a arduino</code> para que las opciones tomen efecto.</p>
 <p>Si se desea tomar una foto se debe seleccionar la opción <code>Tomar Foto</code> e ingresarle el nombre que quiere que tenga la foto.</p>
+<H2>Uso del menú</H2>
+<p>
+Es necesario seleccionar la <b>opción 1</b> si es la primer vez que se utiliza, esta opción es <b>COnfigurar servidor</b> . Así, por seleccionada esta opción, se observan varios items a escojer, ingresando a cualquiera se le asigna el control manual, esto quiere decir que se le asigna los estados iniciales a los acutadores.<p>
+<p>
+Vale mencionar que el estado '0' significa apagado y el estado '1' significa encendido.<p>
+<p>
+Para tomar una fotografía se selecciona la opción '2', luego se debe ingresar el Nombre de la imagen y se procede a tomar la imagen en formato '.jpg', guardándola en el directorio donde se clonó el repositorio.<p>
+<p>
+Si se selecciona la obpción '3', se seleciona el arduino deseado para enviarle el protocolo, de esta manera el sistema estará trabajando de manera automática.<p>

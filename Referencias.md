@@ -1,4 +1,5 @@
 <H1>Fuentes Bibliográficas</H2>
+<H3>
 <ul>
 <li>Arduino.c.c. (2016). <b>Arduino-Introduction</b>. Recuperado el 5 de abril del 2016 desde: <code><a href="https://www.arduino.cc/en/Guide/Introduction" target="_blank">www.arduino.cc/en/Guide/Introduction</a> </code>
 <li>Chris Liechti. <b>Python</b>. pyserial (versión 3.0.1). [software]. Disponible en: <code>
@@ -11,3 +12,4 @@
 <li>Wiring.<b>Frontpage-Wiring</b>. Recuperado el 3 de abril del 2016 desde: <code>
 <a href="http://wiring.org.co/" target="_blank">www.wiring.org.co/</a> </code>
 </ul>
+</H3>

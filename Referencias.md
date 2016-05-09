@@ -1,6 +1,6 @@
 <H1>Fuentes Bibliográfias</H2>
 <ul>
-<li>Arduino.c.c. (2016). <b>Arduino-Introduction</b>. Recuperado el 5 de abril del 2016 desde: <code>https://www.arduino.cc/en/Guide/Introduction</code>
+<li>Arduino.c.c. (2016). <b>Arduino-Introduction</b>. Recuperado el 5 de abril del 2016 desde: <code><a href="https://www.arduino.cc/en/Guide/Introduction" target="_blank">www.arduino.cc/en/Guide/Introduction</a> </code>
 <li>Chris Liechti. <b>Python</b>. pyserial (versión 3.0.1). [software]. Disponible en: <code>https://pypi.python.org/pypi/pyserial</code>
 <li>Colegio de Ingenieros Especialistas de Córdoba. (2011). <b>Guía de contenidos mínimos para la elaboración de un proyecto de domótica</b>. Recuperado de: <code>http://web.archive.org/web/20120710203547/http://ingenieria.org.ar/archivos/Domotica-CIEC.pdf</code>
 <li>OpenSSH. <b>Openssh Features</b>. Recuperado el 4 de abril del 2016 desde : <code>http://www.openssh.com/features.html</code>

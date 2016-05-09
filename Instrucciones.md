@@ -11,12 +11,12 @@
 Para el proyecto se utilizó la distribución <a href="https://www.raspbian.org">Raspbian</a> como el sistema operativo que corre en el Raspberry Pi. Para instalar este sistema operativo, siga las <a href="https://www.raspberrypi.org/documentation/installation/installing-images/">instrucciones</a> oficiales de instalación.
 </p>
 
-<H2>Obtención del codigo</H2>
+<H2>Obtención del código</H2>
 <p>Vaya al directorio donde quiere instalar el programa</p>
 <code>pi@raspberrypi:~$ git clone https://github.com/alonsomonterofuentes/dhsl</code>
 <p>
 
-<H2>Instalacion del Sistema</H2>
+<H2>Instalación del Sistema</H2>
 Una vez dentro del sistema operativo, instale Arduino IDE. Puede hacer esto desde la terminal con:
 </p>
 <code>
@@ -30,7 +30,7 @@ Cuando Arduino IDE esté instalado, ejecútelo:
 Ahora de ahí,abra el archivo <code>iluminacion.ino</code>
 </p>
 <p>Conecte un arduino y presione <code>ctrl+u</code> para subir el programa al arduino.</p> 
-<p>Fíjese en la esquina derecha inferior a cual puerto está conectado el arduino, por ejemplo</p>
+<p>Observe en la esquina derecha inferior a cual puerto está conectado el arduino, por ejemplo</p>
 <code>Arduino Uno on /dev/tty/ACM0 </code>
 <p>Conecte el segundo arduino y suba* el programa <code>ventilador.ino</code>.</p>
 <p>*Asegurarse de que no se este subiendo al mismo puerto, esto puede ser verificado como en esta imagen:</p>
@@ -70,7 +70,7 @@ Si se selecciona control automático, es importante darle un valor a la distanci
 <p>Si se desea tomar una foto se debe seleccionar la opción <code>Tomar Foto</code> e ingresarle el nombre que quiere que tenga la foto.</p>
 <H2>Uso del menú</H2>
 <p>
-Es necesario seleccionar la <b>opción 1</b> si es la primer vez que se utiliza, esta opción es <b>COnfigurar servidor</b> . Así, por seleccionada esta opción, se observan varios items a escojer, ingresando a cualquiera se le asigna el control manual, esto quiere decir que se le asigna los estados iniciales a los acutadores.<p>
+Es necesario seleccionar la <b>opción 1</b> si es la primer vez que se utiliza, esta opción es <b>Configurar servidor</b> . Así, por seleccionada esta opción, se observan varios items a escojer, ingresando a cualquiera se le asigna el control manual, esto quiere decir que se le asigna los estados iniciales a los acutadores.<p>
 <p>
 Vale mencionar que el estado '0' significa apagado y el estado '1' significa encendido.<p>
 <p>

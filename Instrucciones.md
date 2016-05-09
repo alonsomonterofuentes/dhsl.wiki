@@ -36,7 +36,7 @@ Ahora de ahí,abra el archivo <code>iluminacion.ino</code>
 <p>*Asegurarse de que no se este subiendo al mismo puerto, esto puede ser verificado como en esta imagen:</p>
 <img src="https://www.arduino.cc/en/uploads/Guide/Edison_linux_port_select.png" style="width:304px;height:228px;">
 <p>Cuando los arduinos esten conectados, se debe conectar una cámara web al Raspberry Pi</p>
-<H1>Instrucciones de uso y menú</H1>
+<H1>Instrucciones de uso (menú)</H1>
 <p>
 Una vez que ambos arduinos estén conectados, y con su programa subido, vaya el directorio donde clonó el repositorio y corra el comando </p>
 <code>pi@raspberrypi:~/dhsl$ python menu.py</code>
